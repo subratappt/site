@@ -1,75 +1,80 @@
-var myArray = []
-$.getJSON("data/pub.json", function (jsonData) {
-    // console.log(jsonData); 
-    myArray = jsonData["items"];
-    // console.log(myArray)
-    buildTable(myArray)
-});
+// Builds the publication list from data/pub.json (Zotero / Better BibTeX export).
+const MY_NAME = 'S. Das';
 
+fetch('data/pub.json')
+    .then(response => response.json())
+    .then(jsonData => buildTable(jsonData.items))
+    .catch(() => {
+        document.getElementById('myTable').innerHTML =
+            '<tr><td colspan="2">Could not load the publication list. Please see ' +
+            '<a href="https://scholar.google.com/citations?user=PvcLNcIAAAAJ&hl=en">Google Scholar</a>.</td></tr>';
+    });
 
-function toggleAbstract(abstractId) {
-    var abstractDiv = document.getElementById(abstractId);
-    var abstractTrigger = abstractDiv.previousElementSibling; // Assuming the <b> tag is directly before the <div>
+function toggleAbstract(button) {
+    const abstractDiv = document.getElementById(button.getAttribute('aria-controls'));
+    const open = abstractDiv.hidden;
+    abstractDiv.hidden = !open;
+    button.setAttribute('aria-expanded', open);
+}
 
-    if (abstractDiv.style.display === "none") {
-        abstractDiv.style.display = "block";
-        abstractTrigger.innerHTML = abstractTrigger.innerHTML.replace('▶', '▼');
-    } else {
-        abstractDiv.style.display = "none";
-        abstractTrigger.innerHTML = abstractTrigger.innerHTML.replace('▼', '▶');
+// "Vito W." -> "V. W."
+function initials(firstName) {
+    return firstName.split(/[\s.]+/).filter(Boolean).map(part => part[0] + '.').join(' ');
+}
+
+function formatAuthors(creators) {
+    const names = creators
+        .filter(c => c.creatorType === 'author')
+        .map(c => {
+            const name = initials(c.firstName) + ' ' + c.lastName;
+            // keep initials and surname on one line
+            const shown = name.replace(/ /g, '&nbsp;');
+            return name === MY_NAME ? `<strong>${shown}</strong>` : shown;
+        });
+    if (names.length <= 1) return names.join('');
+    return names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
+}
+
+function formatVenue(item, year) {
+    if (item.itemType === 'journalArticle') {
+        return `${item.journalAbbreviation} <b>${item.volume}</b>, ${item.pages} (${year})`;
+    } else if (item.itemType === 'preprint') {
+        return `arXiv:${item.archiveID.replace(/^arXiv:/, '')} (${year})`;
+    } else if (item.itemType === 'conferencePaper') {
+        return `${item.journalAbbreviation || item.publicationTitle}, ${item.pages.replace('-', '–')} (${year})`;
     }
+    return year;
 }
 
 function buildTable(data) {
-    var table = document.getElementById('myTable')
-    table.innerHTML = ''
-    // Assuming data is an array of objects and each object has a date property
-    data.sort(function (a, b) {
-        var dateA = new Date(a.date); // Convert date string to Date object
-        var dateB = new Date(b.date); // Convert date string to Date object
-        return dateB - dateA; // Sort in descending order
-    });
-    var lastYear = null;
-    for (var i = 0; i < data.length; i++) {
-        var date = new Date(data[i].date)
-        var yy = date.getFullYear()
-        if (lastYear !== null && yy !== lastYear) {
-            // If the year changes, insert a horizontal line
-            table.innerHTML += '<tr><td colspan="100%" style="padding: 0; height: auto;"><hr style="margin: 0;"></td></tr>';
-        }
-        lastYear = yy;
-        var mm = date.getMonth()
-        var creators = data[i].creators
-        var authorList = ''
-        and = ''
-        var mynote = data[i].mynote ? data[i].mynote : ''
-        for (var j = 0; j < creators.length; j++) {
-            if (j > 0 && j == creators.length - 1) {
-                and = " and "
-            }
-            authorList += and + creators[j].firstName + " " + creators[j].lastName + ", ";
-        }
-        var journal = null;
-        if (data[i].itemType == "journalArticle") {
-            dataIssue = data[i].issue ? " (" + data[i].issue + ")" : ""
-            journal = data[i].journalAbbreviation + " " + data[i].volume + dataIssue + ", " + data[i].pages
-        } else if (data[i].itemType == "preprint") {
-            journal = "arXiv preprint " + data[i].archiveID
-        } else if (data[i].itemType == "conferencePaper") {
-            journal = data[i].proceedingsTitle + ", " + data[i].pages
-        }
+    const table = document.getElementById('myTable');
+    // ISO dates (YYYY, YYYY-MM or YYYY-MM-DD) sort correctly as strings
+    data.sort((a, b) => b.date.localeCompare(a.date));
 
-        var row = `<tr style="font-family: Garamond, serif; font-size:18px;">
-        <td>${yy}</td>
-        <td class="text-wrap"> <i style="color: #565656;">${data[i].title}</i>, ${authorList}  <a href="${data[i].url}" style="text-decoration: none; color: #016d9b">${journal}</a> ${mynote} <b style="color: #565656; cursor: pointer;" onclick="toggleAbstract('abstract${i}')">▶ Abstract</b>
-            <div id="abstract${i}" style="display: none; font-family: 'Times New Roman'; font-size:16px ; color: black; margin-top: 10px;border: 1px solid #ccc; border-radius: 8px; padding: 10px;background-color:#e8e8e8;">
-                ${data[i].abstractNote ? data[i].abstractNote : "No abstract available."}
-            </div>
+    const count = document.getElementById('pub-count');
+    if (count) count.textContent = data.length;
+
+    let rows = '';
+    let lastYear = null;
+    data.forEach((item, i) => {
+        const year = item.date.slice(0, 4);
+        const links = [];
+        if (item.arxiv) {
+            links.push(`<a class="pub-link" href="https://arxiv.org/abs/${item.arxiv}" target="_blank" rel="noopener">arXiv</a>`);
+        }
+        links.push(`<button type="button" class="pub-link" aria-expanded="false" aria-controls="abstract${i}" onclick="toggleAbstract(this)">Abstract</button>`);
+
+        rows += `<tr${year !== lastYear && lastYear !== null ? ' class="year-start"' : ''}>
+        <td class="pub-year">${year !== lastYear ? year : ''}</td>
+        <td>
+            <a class="pub-title" href="${item.url}" target="_blank" rel="noopener">${item.title}</a>
+            <div class="pub-authors">${formatAuthors(item.creators)}</div>
+            <div class="pub-venue"><a href="${item.url}" target="_blank" rel="noopener">${formatVenue(item, year)}</a>${item.mynote ? ' ' + item.mynote : ''}</div>
+            <div class="pub-links">${links.join('')}</div>
+            <div class="pub-abstract" id="abstract${i}" hidden>${item.abstractNote || 'No abstract available.'}</div>
         </td>
-   </tr>`;
-        table.innerHTML += row;
-    }
+    </tr>`;
+        lastYear = year;
+    });
+    table.innerHTML = rows;
 }
-
-
-

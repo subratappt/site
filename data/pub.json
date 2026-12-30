@@ -113,7 +113,7 @@
       "version": 20101,
       "itemType": "journalArticle",
       "title": "Role of vector polarizability induced by a linearly polarized focused Laguerre–Gaussian light: applications in optical trapping and ultracold spinor mixture",
-      "abstractNote": "We unravel the impact of vector polarizability, induced by a linearly polarized focused Laguerre–Gaussian (LG) light, to accurately determine the magic wavelengths for the clock transitions $$4s_{\\frac{1}{2}}- 3d_{\\frac{3}{2}, \\frac{5}{2}}$$of Sc$$^{2+}$$ion and to achieve singlet-pairing process in ultracold mixture of $$^{87}$$Rb and $$^{23}$$Na atoms. We examine how the orbital angular momentum and spin-orbit coupling of the light can intervene in calculating the dynamic electric dipole polarizabilities of the atomic states and, consequently, the magic wavelengths for the clock transitions of Sc$$^{2+}$$ion. As the vector polarizability can create a species-dependent synthetic magnetic field, by combining it with the real magnetic field, we propose a controlling mechanism of the interspecies singlet-pairing process, $$\\beta _{+1}+\\gamma _{-1} \\leftrightarrow \\beta _{-1}+\\gamma _{+1}$$, where $$\\beta $$and $$\\gamma $$denote the two atomic species, $$^{87}$$Rb and $$^{23}$$Na, respectively, of the ultracold heteronuclear spinor mixture. The subscript $$\\pm 1$$refers to their magnetic quantum numbers. This singlet-pairing process cannot be distinguished from the much stronger other spin-mixing processes by applying an external magnetic field only. We demonstrate that a linearly polarized focused LG light provides a way to isolate the singlet-pairing process due to the presence of orbital angular momentum in the light.",
+      "abstractNote": "We unravel the impact of vector polarizability, induced by a linearly polarized focused Laguerre–Gaussian (LG) light, to accurately determine the magic wavelengths for the clock transitions 4s<sub>1/2</sub>–3d<sub>3/2, 5/2</sub> of Sc<sup>2+</sup> ion and to achieve singlet-pairing process in ultracold mixture of <sup>87</sup>Rb and <sup>23</sup>Na atoms. We examine how the orbital angular momentum and spin-orbit coupling of the light can intervene in calculating the dynamic electric dipole polarizabilities of the atomic states and, consequently, the magic wavelengths for the clock transitions of Sc<sup>2+</sup> ion. As the vector polarizability can create a species-dependent synthetic magnetic field, by combining it with the real magnetic field, we propose a controlling mechanism of the interspecies singlet-pairing process, β<sub>+1</sub> + γ<sub>−1</sub> ↔ β<sub>−1</sub> + γ<sub>+1</sub>, where β and γ denote the two atomic species, <sup>87</sup>Rb and <sup>23</sup>Na, respectively, of the ultracold heteronuclear spinor mixture. The subscript ±1 refers to their magnetic quantum numbers. This singlet-pairing process cannot be distinguished from the much stronger other spin-mixing processes by applying an external magnetic field only. We demonstrate that a linearly polarized focused LG light provides a way to isolate the singlet-pairing process due to the presence of orbital angular momentum in the light.",
       "date": "2022-08-08",
       "language": "en",
       "shortTitle": "Role of vector polarizability induced by a linearly polarized focused Laguerre–Gaussian light",
@@ -235,7 +235,8 @@
       "itemID": 4190,
       "itemKey": "T99UUKKI",
       "libraryID": 1,
-      "select": "zotero://select/library/items/T99UUKKI"
+      "select": "zotero://select/library/items/T99UUKKI",
+      "arxiv": "2407.02481"
     },
     {
       "version": 20101,
@@ -430,7 +431,7 @@
       "itemType": "journalArticle",
       "title": "Pattern formation and evidence of quantum turbulence in binary Bose-Einstein condensates interacting with a pair of Laguerre-Gaussian laser beams",
       "abstractNote": "We theoretically investigate the out-of-equilibrium dynamics in binary Bose-Einstein condensate confined within two-dimensional box potentials. One species of the condensate interacts with a pair of oppositely wound, but otherwise identical Laguerre-Gaussian laser pulses, while the other species is influenced only via the interspecies interaction. Depending on the number of helical windings (or the magnitude of topological charge), the species directly participating in the interaction with lasers is dynamically segmented into distinct parts that collide together as the pulses gradually diminish. This collision event generates nonlinear structures in the related species, coupled with the complementary structures produced in the other species, due to the interspecies interaction. The long-time dynamics of the optically perturbed species is found to develop the Kolmogorov-Saffman scaling law in the incompressible kinetic energy spectrum, a characteristic feature of quantum turbulence. This study warrants the usage of Laguerre-Gaussian beams for future experiments on quantum turbulence in Bose-Einstein condensates.",
-      "date": "January 6, 2022",
+      "date": "2022-01-06",
       "language": "en",
       "libraryCatalog": "ScienceDirect",
       "url": "https://www.sciencedirect.com/science/article/pii/S037596012100640X",
@@ -558,7 +559,7 @@
     {
       "version": 21312,
       "itemType": "journalArticle",
-      "title": "Control of $^{164}\\mathrm{Dy}$ {Bose-Einstein} condensate phases and dynamics with dipolar anisotropy",
+      "title": "Control of <sup>164</sup>Dy Bose-Einstein condensate phases and dynamics with dipolar anisotropy",
       "abstractNote": "We investigate the quench dynamics of quasi-one- and two-dimensional dipolar Bose-Einstein condensates of 164Dy atoms under the influence of a fast rotating magnetic field. The magnetic field thus controls both the magnitude and sign of the dipolar potential. We account for quantum fluctuations, critical to formation of exotic quantum droplet and supersolid phases in the extended Gross-Pitaevskii formalism, which includes the so-called Lee-Huang-Yang correction. An analytical variational ansatz allows us to obtain the phase diagrams of the superfluid and droplet phases. The crossover from the superfluid to the supersolid phase and to single and droplet arrays is probed with particle number and dipolar interaction. The dipolar strength is tuned by rotating the magnetic field with subsequent effects on phase boundaries. Following interaction quenches across the aforementioned phases, we monitor the dynamical formation of supersolid clusters or droplet lattices. We include losses due to three-body recombination over the crossover regime, where the three-body recombination rate coefficient scales with the fourth power of the scattering length (as) or the dipole length (add). For fixed values of the dimensionless parameter, εdd=add/as, tuning the dipolar anisotropy leads to an enhancement of the droplet lifetimes.",
       "date": "2022-11-21",
       "libraryCatalog": "APS",
@@ -790,7 +791,7 @@
       "version": 21564,
       "itemType": "journalArticle",
       "title": "Parametrically excited star-shaped patterns at the interface of binary Bose-Einstein condensates",
-      "date": "2020-9-14",
+      "date": "2020-09-14",
       "language": "en",
       "libraryCatalog": "DOI.org (Crossref)",
       "url": "https://link.aps.org/doi/10.1103/PhysRevA.102.033320",
@@ -1043,7 +1044,7 @@
       "version": 20102,
       "itemType": "conferencePaper",
       "title": "Spin-Orbit Coupled Rotating Spin-1 Bose-Einstein Condensates Under the Influence of External Magnetic Field",
-      "abstractNote": "We investigate the topological excitations in the ground state of a spin-orbit (SO) coupled rotating spin-1 ferromagnetic Bose-Einstein condensate (BEC) under the influence of externally applied magnetic field. We numerically solve the Gross-Pitaevskii equation to study the ground state of these cases of SO coupled BEC with and without rotation considering different choices of magnetic fields to depict the competition between interatomic interaction, Rashba SO coupling, rotation and magnetic field. For a non-rotating spin-1 BEC without magnetic field, we observe a state with (0,+1,+2) type vortex at the centre, where the number in the parenthesis represents the vortex charge. For the rotating case, we observe that the vortices are arranged in exotic vortex structures owing to the choice of magnetic field applied - (a) along $$z-$$z-direction, (b) in $$x-y$$x-yplane. These exotic structures include vortex-lattices, vortex-pair, vortex dipole, ghost vortices owing to different cases.",
+      "abstractNote": "We investigate the topological excitations in the ground state of a spin-orbit (SO) coupled rotating spin-1 ferromagnetic Bose-Einstein condensate (BEC) under the influence of externally applied magnetic field. We numerically solve the Gross-Pitaevskii equation to study the ground state of these cases of SO coupled BEC with and without rotation considering different choices of magnetic fields to depict the competition between interatomic interaction, Rashba SO coupling, rotation and magnetic field. For a non-rotating spin-1 BEC without magnetic field, we observe a state with (0,+1,+2) type vortex at the centre, where the number in the parenthesis represents the vortex charge. For the rotating case, we observe that the vortices are arranged in exotic vortex structures owing to the choice of magnetic field applied - (a) along <i>z</i>-direction, (b) in <i>x</i>-<i>y</i> plane. These exotic structures include vortex-lattices, vortex-pair, vortex dipole, ghost vortices owing to different cases.",
       "date": "2024",
       "language": "en",
       "libraryCatalog": "Springer Link",
@@ -1148,7 +1149,40 @@
       "itemKey": "7T9NG9F4",
       "libraryID": 1,
       "select": "zotero://select/library/items/7T9NG9F4",
-      "publicationTitle": "Proceedings of the 2nd International Conference on Nonlinear Dynamics and Applications (ICNDA 2024), Volume 1"
+      "publicationTitle": "Proceedings of the 2nd International Conference on Nonlinear Dynamics and Applications (ICNDA 2024), Volume 1",
+      "url": "https://doi.org/10.1007/978-3-031-66874-6_25",
+      "journalAbbreviation": "Springer Proc. Phys. 405 (ICNDA 2024)"
+    },
+    {
+      "itemType": "journalArticle",
+      "title": "Quantum Hall correlations in tilted extended Bose-Hubbard chains",
+      "abstractNote": "We demonstrate characteristics of a bosonic fractional quantum Hall (FQH) state in a one-dimensional extended Bose-Hubbard model (eBHM) with a static tilt. In the large tilt limit, quenched kinetic energy leads to emergent dipole moment conservation, enabling mapping to a model generating FQH states. Using exact diagonalization, density matrix renormalization group, and an analytical transfer matrix approach, we analyze energy and entanglement properties to reveal FQH correlations. Our findings set the stage for the use of quenched kinetics in simple time-reversal invariant eBHMs to explore emergent phenomena.",
+      "date": "2026-01-27",
+      "url": "https://doi.org/10.1103/2w5f-bh3p",
+      "volume": "113",
+      "issue": "1",
+      "pages": "L011304",
+      "publicationTitle": "Physical Review A",
+      "journalAbbreviation": "Phys. Rev. A",
+      "DOI": "10.1103/2w5f-bh3p",
+      "arxiv": "2510.27685",
+      "creators": [
+        {
+          "firstName": "Hrushikesh",
+          "lastName": "Sable",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Subrata",
+          "lastName": "Das",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Vito W.",
+          "lastName": "Scarola",
+          "creatorType": "author"
+        }
+      ]
     }
   ]
 }
