@@ -5,11 +5,19 @@
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <title>Subrata Das</title>
+  <meta name="description"
+    content="Subrata Das, Quantum Error Correction Engineer at QpiAI. Quantum error correction, fault-tolerant quantum computing, tensor networks and quantum many-body physics." />
+  <link rel="canonical" href="https://subratappt.github.io/site/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Subrata Das" />
+  <meta property="og:description"
+    content="Quantum error correction and fault-tolerant quantum computing; tensor networks and quantum many-body physics." />
+  <meta property="og:url" content="https://subratappt.github.io/site/" />
+  <meta property="og:image" content="https://subratappt.github.io/site/img/headshot-512.jpg" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/background.css" />
 
   <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
@@ -17,266 +25,552 @@
   <link rel="manifest" href="img/favicon/site.webmanifest">
   <link rel="mask-icon" href="img/favicon/safari-pinned-tab.svg" color="#5bbad5">
   <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#151e27">
 
-  <title>Subrata</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-91LTW6P0R0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-91LTW6P0R0');
+  </script>
 </head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-91LTW6P0R0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-
-  gtag('config', 'G-91LTW6P0R0');
-</script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 
 <body>
-  <!-- Navigation bar -->
-  <div class="header">
-    <nav class=" navbar navbar-fixed-top navbar-expand-lg nav-bg-color navbar-dark shadow">
-      <div class="container">
-        <a href="#" class="navbar-brand">Subrata Das</a>
+  <div class="main-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-content">
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
-          <span class="navbar-toggler-icon"></span>
+        <!-- Profile Image and Info -->
+        <div class="profile-image">
+          <img src="img/headshot-512.jpg" alt="Subrata Das" width="150" height="150" />
+        </div>
+        <!-- Name and Title -->
+        <div class="profile-info">
+          <h1 class="profile-name">Subrata Das</h1>
+          <p class="profile-title">Quantum Error Correction Engineer</p>
+          <p class="profile-subtitle"><a href="https://www.qpiai.tech/" target="_blank" rel="noopener">QpiAI</a>,
+            Bangalore</p>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <a href="mailto:subratappt@gmail.com">subratappt@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            <span>Bangalore, India</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+            <span>PhD in Physics, IIT Kharagpur</span>
+          </div>
+        </div>
+
+        <button type="button" class="cv-button" onclick="showCvNote(this)">
+          <span class="cv-label"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV</span>
+          <span class="cv-hint" role="status"><i class="fas fa-envelope" aria-hidden="true"></i> Just drop an email</span>
         </button>
 
-        <div class="collapse navbar-collapse" id="navmenu">
-          <ul class="navbar-nav ms-auto">
-            <!-- <li class="nav-item active">
-            <a href="#home" class="nav-link">Home</a>
-          </li> -->
-            <li class="nav-item">
-              <a href="#aboutme" class="nav-link">About Me</a>
-            </li>
-            <li class="nav-item">
-              <a href="#research" class="nav-link">Research</a>
-            </li>
-            <li class="nav-item">
-              <a href="publications.html" class="nav-link">Publications</a>
-            </li>
-            <!--           <li class="nav-item">
-            <a href="etc.html" class="nav-link">.etc</a>
-          </li> -->
-          </ul>
+        <!-- Social Links -->
+        <div class="social-icons">
+          <a href="https://scholar.google.com/citations?user=PvcLNcIAAAAJ&hl=en" target="_blank" rel="noopener"
+            title="Google Scholar">
+            <img src="img/icons/Google_Scholar_logo.svg" alt="Google Scholar" />
+          </a>
+          <a href="https://www.researchgate.net/profile/Subrata-Das-11" target="_blank" rel="noopener"
+            title="ResearchGate">
+            <img src="img/icons/ResearchGate.svg" alt="ResearchGate" />
+          </a>
+          <a href="https://orcid.org/0000-0003-4527-8308" target="_blank" rel="noopener" title="ORCID">
+            <img src="img/icons/orcid-icon.svg" alt="ORCID" />
+          </a>
+          <a href="https://www.linkedin.com/in/subratappt/" target="_blank" rel="noopener" title="LinkedIn">
+            <img src="img/icons/linkedin-icon.svg" alt="LinkedIn" />
+          </a>
+          <a href="https://github.com/subratappt" target="_blank" rel="noopener" title="GitHub">
+            <img src="img/icons/github-icon-white.svg" alt="GitHub" />
+          </a>
         </div>
+
       </div>
-    </nav>
-  </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <nav class="navbar" aria-label="Sections">
+        <span class="navbar-title">About Me</span>
+        <div class="navbar-menu">
+          <a href="#about" class="active">About</a>
+          <a href="#cv">CV</a>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+        </div>
+      </nav>
 
 
+      <!-- ===================== About ===================== -->
+      <section class="content-section" id="about">
+        <p class="lead">
+          I am a Quantum Error Correction Engineer at <a href="https://www.qpiai.tech/" target="_blank"
+            rel="noopener">QpiAI</a> in Bangalore, India, where I work on quantum error correction and fault
+          tolerance for superconducting quantum processors. I am interested in what it takes to make fault tolerance
+          practical on real devices: realistic noise, fast and accurate decoding, and the cost of logical
+          operations.
+        </p>
+        <p>
+          Before joining QpiAI, I was a Postdoctoral Research Associate in the Department of Physics at Virginia Tech
+          (2023&ndash;2025), working with Prof. Vito W. Scarola on quantum many-body physics. There I introduced
+          vortex-trajectory correlations as a way to tell supersolid from superfluid phases of dipolar quantum gases
+          (<a href="https://doi.org/10.1103/PhysRevLett.134.163401" target="_blank" rel="noopener">Phys. Rev. Lett.
+            2025</a>), and used DMRG and exact diagonalization to uncover fractional quantum Hall correlations in
+          tilted Bose&ndash;Hubbard chains
+          (<a href="https://doi.org/10.1103/2w5f-bh3p" target="_blank" rel="noopener">Phys. Rev. A Letter, 2026</a>).
+        </p>
+        <p>
+          I received my PhD in Physics from the Indian Institute of Technology Kharagpur in 2022, working with
+          Prof. Sonjoy Majumder on light-induced vortices and quantum turbulence in two-dimensional Bose&ndash;Einstein
+          condensates. Before that I studied physics at the University of Calcutta (MSc) and at Ananda Chandra College,
+          University of North Bengal (BSc), supported throughout by a DST-INSPIRE scholarship.
+        </p>
+        <p>
+          Across these projects I have spent nearly ten years writing research software in C++, CUDA, Python and
+          Julia and running large-scale simulations on HPC clusters, supported in part by a $5,000 Google Cloud
+          research credit award for GPU simulations.
+        </p>
 
-  <!-- Sections -->
-  <section id="aboutme" class="p-5 text-center text-sm-start">
-    <div class="container">
-      <!-- <div class="card"> -->
-      <div class="row align-items-center">
-        <h1 class="txt_color_h mt-4 ">About Me</h1>
-        <div class="col-md-6 txt_color">
+        <h2 class="section-title">News</h2>
+        <ul class="news-list">
+          <li><span class="news-date">2026</span>
+            <span>Filed a patent application as lead inventor (QpiAI).</span></li>
+          <li><span class="news-date">Jan 2026</span>
+            <span><a href="https://doi.org/10.1103/2w5f-bh3p" target="_blank" rel="noopener"><i>Quantum Hall
+                  correlations in tilted extended Bose&ndash;Hubbard chains</i></a> published as a Letter in Physical
+              Review A.</span></li>
+          <li><span class="news-date">Dec 2025</span>
+            <span>Joined QpiAI, Bangalore, as a Quantum Error Correction Engineer.</span></li>
+          <li><span class="news-date">Apr 2025</span>
+            <span><a href="https://doi.org/10.1103/PhysRevLett.134.163401" target="_blank" rel="noopener"><i>Unveiling
+                  Supersolid Order via Vortex Trajectory Correlations</i></a> published in Physical Review
+              Letters.</span></li>
+          <li><span class="news-date">Mar 2025</span>
+            <span>Talk at the APS March Meeting, Anaheim, CA.</span></li>
+        </ul>
+
+        <h2 class="section-title">Research Interests</h2>
+        <div class="interests-container">
+          <div class="interest-card featured">
+            <div class="interest-title">Quantum Error Correction</div>
+            <div class="interest-description">Stabilizer codes, from surface codes to quantum LDPC codes.</div>
+          </div>
+          <div class="interest-card featured">
+            <div class="interest-title">Fault Tolerance</div>
+            <div class="interest-description">Lattice surgery, logical operations, resource estimates.</div>
+          </div>
+          <div class="interest-card featured">
+            <div class="interest-title">Decoding</div>
+            <div class="interest-description">Inferring errors from syndromes, quickly and accurately.</div>
+          </div>
+          <div class="interest-card featured">
+            <div class="interest-title">Quantum Noise</div>
+            <div class="interest-description">Realistic noise models for quantum processors.</div>
+          </div>
+          <div class="interest-card">
+            <div class="interest-title">Tensor Networks</div>
+            <div class="interest-description">DMRG and matrix-product states for quantum many-body systems.</div>
+          </div>
+          <div class="interest-card">
+            <div class="interest-title">Many-Body Physics</div>
+            <div class="interest-description">Emergent phases of strongly correlated lattice models.</div>
+          </div>
+          <div class="interest-card">
+            <div class="interest-title">Quantum Gases</div>
+            <div class="interest-description">Bose&ndash;Einstein condensates and dipolar supersolids.</div>
+          </div>
+          <div class="interest-card">
+            <div class="interest-title">Quantum Vortices</div>
+            <div class="interest-description">Quantized vortices and quantum turbulence.</div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ===================== CV ===================== -->
+      <section class="content-section" id="cv" hidden>
+        <div class="cv-actions">
+          <button type="button" class="cv-button" onclick="showCvNote(this)">
+            <span class="cv-label"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV</span>
+            <span class="cv-hint" role="status"><i class="fas fa-envelope" aria-hidden="true"></i> Just drop an email</span>
+          </button>
+          <span class="cv-note">References available on request.</span>
+        </div>
+
+        <h2 class="section-title">Experience</h2>
+        <div class="cv-entry">
+          <div class="cv-when">Dec 2025 &ndash; Present<span class="cv-where">Bangalore, India</span></div>
+          <div>
+            <h3>QpiAI India Pvt Ltd</h3>
+            <div class="cv-role">Quantum Error Correction Engineer</div>
+            <ul>
+              <li>Quantum error correction for superconducting quantum processors: circuit-level simulation of
+                stabilizer codes and qLDPC codes with realistic noise, logical-error-rate and threshold studies, and
+                decoding.</li>
+              <li>Lead inventor on a patent application (filed 2026).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-when">May 2023 &ndash; Nov 2025<span class="cv-where">Blacksburg, VA, USA</span></div>
+          <div>
+            <h3>Virginia Tech</h3>
+            <div class="cv-role">Postdoctoral Research Associate, Department of Physics</div>
+            <ul>
+              <li>Developed a method using vortex-trajectory correlations to distinguish supersolid and superfluid
+                phases of quantum gases, published in <i>Phys. Rev. Lett.</i> <b>134</b>, 163401 (2025).</li>
+              <li>Studied fractional quantum Hall correlations in tilted extended Bose&ndash;Hubbard chains, arising
+                from emergent dipole conservation, using DMRG, exact diagonalization and analytical MPS methods
+                (<i>Phys. Rev. A</i> <b>113</b>, L011304 (2026)).</li>
+              <li>Worked on a hybrid tensor-network and exact-diagonalization algorithm to study thermalization in
+                quantum many-body systems.</li>
+              <li>Implemented high-performance C++ and Julia DMRG codes, reducing space complexity to extend
+                accessible system sizes by 4&ndash;20&times;.</li>
+              <li>Accelerated 3D Gross&ndash;Pitaevskii simulations by 30&times; by porting a CPU-bound C++ solver to
+                CUDA GPU kernels.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-when">Jul 2018 &ndash; Sep 2022<span class="cv-where">Kharagpur, India</span></div>
+          <div>
+            <h3>Indian Institute of Technology Kharagpur</h3>
+            <div class="cv-role">Senior Research Fellow</div>
+            <ul>
+              <li>Built a parallelized C++ framework with a Python C API for Bose&ndash;Einstein condensate and
+                quantum-turbulence simulations, and automated HPC workflows on supercomputers, cutting
+                data-processing time by more than 50%.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 class="section-title">Education</h2>
+        <div class="cv-entry">
+          <div class="cv-when">2016 &ndash; 2022</div>
+          <div>
+            <h3>PhD in Physics, Indian Institute of Technology Kharagpur</h3>
+            <ul>
+              <li>Thesis: <i>Light-induced vortex and quantum turbulence in two-dimensional Bose&ndash;Einstein
+                  condensates.</i></li>
+              <li>Coursework: Quantum Computation and Quantum Information, Advanced Computational Physics.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-when">2014 &ndash; 2016</div>
+          <div>
+            <h3>MSc in Physics, University of Calcutta</h3>
+            <ul>
+              <li>Focus: computational physics, condensed matter physics, solid-state electronics, nonlinear
+                dynamics.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-when">2011 &ndash; 2014</div>
+          <div>
+            <h3>BSc in Physics (Honours), Ananda Chandra College, University of North Bengal</h3>
+          </div>
+        </div>
+
+        <h2 class="section-title">Research &amp; Technical Skills</h2>
+        <dl class="skills-grid">
+          <dt>Quantum error correction</dt>
+          <dd>Stabilizer formalism; surface and quantum LDPC codes; decoding algorithms (matching,
+            Union&ndash;Find, belief propagation, tensor networks); code-capacity, phenomenological and circuit-level
+            noise models; logical-error-rate and threshold studies; lattice surgery</dd>
+          <dt>Numerical methods</dt>
+          <dd>DMRG and tensor networks, exact diagonalization, variational Monte Carlo, finite-difference and
+            split-step PDE solvers, Trotter&ndash;Suzuki time evolution</dd>
+          <dt>Quantum software</dt>
+          <dd><span class="tag">Stim</span><span class="tag">PyMatching</span><span class="tag">CUDA-Q
+              QEC</span><span class="tag">Qiskit</span><span class="tag">PennyLane</span></dd>
+          <dt>Programming</dt>
+          <dd><span class="tag">C++</span><span class="tag">Python</span><span class="tag">C</span><span
+              class="tag">Julia</span><span class="tag">Rust</span><span class="tag">Fortran</span><span
+              class="tag">Bash</span><span class="tag">Git</span><span class="tag">CMake</span><span
+              class="tag">Linux</span></dd>
+          <dt>High-performance computing</dt>
+          <dd><span class="tag">CUDA</span><span class="tag">OpenMP</span><span class="tag">MPI</span><span
+              class="tag">SLURM</span><span class="tag">PBS</span><span class="tag">Google Cloud HPC</span><span
+              class="tag">AWS EC2</span></dd>
+          <dt>Scientific software</dt>
+          <dd><span class="tag">MATLAB</span><span class="tag">Mathematica</span><span class="tag">Matplotlib</span><span
+              class="tag">Gnuplot</span><span class="tag">Inkscape</span></dd>
+        </dl>
+
+        <h2 class="section-title">Awards &amp; Honors</h2>
+        <ul class="cv-list">
+          <li>Google Cloud Research Credit Award ($5,000) for HPC simulations, 2024</li>
+          <li>CSIR-UGC NET (JRF), 2016</li>
+          <li>GATE, 2016</li>
+          <li>DST-INSPIRE Scholar, 2011&ndash;2016</li>
+        </ul>
+
+        <h2 class="section-title">Teaching &amp; Mentoring</h2>
+        <div class="cv-entry">
+          <div class="cv-when">2017 &ndash; 2020</div>
+          <div>
+            <h3>Teaching Assistant, Department of Physics, IIT Kharagpur</h3>
+            <ul>
+              <li>Computational Physics (Python, MATLAB), spring semesters 2018&ndash;2020: guided students through
+                numerical modelling and coding projects.</li>
+              <li>Classical Mechanics, autumn semesters 2018&ndash;2019: weekly tutorials and grading.</li>
+              <li>Undergraduate Physics Laboratory, 2017&ndash;2019: supervised experiments and viva voce.</li>
+            </ul>
+          </div>
+        </div>
+        <ul class="cv-list">
+          <li>QpiAI (2026): recruited and supervise a research intern in quantum error correction.</li>
+          <li>IIT Kharagpur: mentored a master's student; supervised a summer intern's research on quantum Monte Carlo
+            methods.</li>
+        </ul>
+
+        <h2 class="section-title">Selected Talks &amp; Posters</h2>
+        <ul class="cv-list">
+          <li><i>Effect of dimensional crossover in a dipolar supersolid</i> (talk), APS March Meeting, Anaheim, CA,
+            USA, March 2025.</li>
+          <li><i>Distinguishing superfluid and supersolid phases using vortex motion</i> (talk), Quantum Technologies
+            using Ultra-Cold Atoms, IISER Pune, India, September 2024.</li>
+          <li><i>Vortex motion in dipolar supersolid</i> (talk), APS March Meeting, Minneapolis, MN, USA, March
+            2024.</li>
+          <li><i>Quantum turbulence in two-dimensional BEC</i> (virtual talk), S&atilde;o Paulo School of Advanced
+            Science on Quantum Fluids and Applications, University of S&atilde;o Paulo, Brazil, February 2020.</li>
+          <li><i>Transfer of orbital angular momentum superposition from an asymmetric LG beam to a BEC</i> (poster),
+            Okinawa School in Physics: Coherent Quantum Dynamics, OIST, Japan, September 2019.</li>
+        </ul>
+      </section>
+
+
+      <!-- ===================== Research ===================== -->
+      <section class="content-section" id="research" hidden>
+        <p class="lead">
+          My research has moved from ultracold quantum gases and many-body physics to quantum error correction and
+          fault-tolerant quantum computing, carrying over tools such as tensor networks and large-scale simulation.
+        </p>
+
+        <h2 class="section-title">Quantum Error Correction &amp; Fault Tolerance</h2>
+        <div class="research-item featured">
+          <h3>Quantum error correction and fault tolerance</h3>
+          <div class="research-meta">QpiAI, Bangalore &middot; Dec 2025 &ndash; present</div>
           <p>
-            I am currently a Postdoctoral Researcher in the Department of Physics at Virginia Tech, USA, where currently I am working on quantum many-body systems using Tensor Network methods based on Matrix Product States (MPS) and Tree Tensor Networks (TTN).
-            <br>
-             I earned my PhD from the Indian Institute of Technology Kharagpur, specializing in Quantum Turbulence in Bose-Einstein Condensates. My theoretical research spans various areas within the broad field of Atomic, Molecular, and Optical Physics. With over 6 years of experience, I have developed scientific code in C++ and excel in data post-processing using Python.<br>
-            I completed my undergraduate studies at the University of North Bengal and my postgraduate studies at the University of Calcutta, where I was awarded the prestigious DST-INSPIRE Scholarship for academic excellence. Recently, I was granted $5000 in Google Cloud Platform (GCP) research credits, which facilitated large-scale simulations of quantum turbulence utilizing advanced GPU architectures for high-performance computing.
+            A fault-tolerant quantum computer stores information in logical qubits spread over many physical qubits,
+            and repeatedly measures stabilizer checks to detect errors without disturbing the encoded state. A
+            classical decoder has to turn this stream of syndromes into corrections fast enough to keep up with the
+            hardware, which on superconducting processors means roughly once every microsecond.
+          </p>
+          <p>
+            Since December 2025 I have worked on quantum error correction for superconducting quantum processors at
+            QpiAI, including circuit-level simulation of stabilizer codes and qLDPC codes with realistic noise. I am
+            the lead inventor on a patent application filed in 2026.
+          </p>
+          <p>
+            My broader interests are stabilizer codes, from the surface code to quantum LDPC codes; decoding
+            algorithms; fault-tolerant logic such as lattice surgery; and the links between error correction and
+            many-body physics. Optimal decoding of the surface code maps onto a disordered statistical-mechanics model,
+            and tensor-network decoders rely on the same matrix-product-state compression that underlies DMRG, so my
+            background in tensor networks and large-scale simulation carries over directly.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Stabilizer codes</span>
+            <span class="tag">Surface codes</span>
+            <span class="tag">Quantum LDPC codes</span>
+            <span class="tag">Decoding</span>
+            <span class="tag">Lattice surgery</span>
+            <span class="tag">Circuit-level noise</span>
+            <span class="tag">Tensor networks</span>
+          </div>
+          <button type="button" class="some-more-button" aria-expanded="true" onclick="toggleCollapsible(this)">Hide
+            figures</button>
+          <div class="collapsible-content">
+            <div class="figure-grid">
+              <figure>
+                <img class="recent-research-img" src="img/works/qec_surface_code.svg" width="340" height="418"
+                  alt="Distance-5 rotated surface code with a chain of two Z errors flipping two X checks" />
+                <figcaption>A distance-5 rotated surface code: 25 data qubits protected by 24 stabilizer checks. A
+                  chain of Z errors (red) flips the two X checks at its ends. The decoder sees only the flipped
+                  checks and must infer a correction.</figcaption>
+              </figure>
+              <figure>
+                <img class="recent-research-img" src="img/works/qec_cycle.svg" width="380" height="448"
+                  alt="The error-correction cycle: encode, measure stabilizers, decode, correct, repeated every cycle" />
+                <figcaption>The error-correction cycle: stabilizer measurements give a syndrome, a classical decoder
+                  infers the likely error, and the correction is applied or tracked, every cycle.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title">Quantum Many-Body Physics</h2>
+        <div class="research-item">
+          <h3>Fractional quantum Hall correlations in tilted Bose&ndash;Hubbard chains</h3>
+          <div class="research-meta">Virginia Tech &middot;
+            <a href="https://doi.org/10.1103/2w5f-bh3p" target="_blank" rel="noopener">Phys. Rev. A 113, L011304
+              (2026)</a>
+          </div>
+          <p>
+            In a one-dimensional extended Bose&ndash;Hubbard chain with a strong static tilt, the kinetic energy is
+            quenched and the dipole moment becomes an emergent conserved quantity. This maps the chain onto a model
+            that generates bosonic fractional quantum Hall states. Using exact diagonalization, the density-matrix
+            renormalization group and an analytical transfer-matrix approach, we found energy and entanglement
+            signatures of fractional quantum Hall correlations, which suggests that quenched kinetics in simple,
+            time-reversal-invariant lattice models can be a route to emergent topological physics. My part was the
+            tensor-network (DMRG) numerics and their analysis.
+          </p>
+          <p>
+            At Virginia Tech I also worked on a hybrid tensor-network and exact-diagonalization algorithm for
+            thermalization in quantum many-body systems, and wrote high-performance C++ and Julia DMRG codes that
+            reach 4&ndash;20&times; larger systems.
           </p>
         </div>
-        <div class="col-md-6 d-flex flex-column align-items-center ">
-          <div style="width: 220px; height: 220px; border-radius: 50%; overflow: hidden;zoom: 1.5;">
-            <img class="img-fluid mx-auto d-block" style="width: 100%; height: 100%; object-fit: cover;"
-              src="img/headshot.jpg" alt="Headshot" />
-          </div>
 
-
-        </div>
-        <div class="col-md-6 d-flex flex-column align-items-center">
-          <p class="mt-3 mb-3" style="font-size: 16px; color: #4a4b4c9c; text-decoration: none;">
-          email: subrata@vt.edu</p>
-
-          <div class="social-icons ">
-            <a href="https://scholar.google.com/citations?user=PvcLNcIAAAAJ&hl=en" target="_blank">
-          <img src="img/icons/Google_Scholar_logo.svg" alt="Google Scholar" />
-        </a>
-            <a href="https://www.researchgate.net/profile/Subrata-Das-11" target="_blank">
-          <img src="img/icons/ResearchGate.svg" alt="ResearchGate" />
-        </a>
-            <a href="https://orcid.org/0000-0003-4527-8308" target="_blank">
-          <img src="img/icons/orcid-icon.svg" alt="ORCID" />
-        </a>
-            <a href="https://www.linkedin.com/in/subratappt/" target="_blank">
-          <img src="img/icons/linkedin-icon.svg" alt="LinkedIn" />
-        </a>
+        <h2 class="section-title">Ultracold Quantum Gases</h2>
+        <div class="research-item">
+          <h3>Distinguishing superfluid and supersolid phases using vortex motion</h3>
+          <div class="research-meta">Virginia Tech &middot;
+            <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.163401" target="_blank"
+              rel="noopener">Phys. Rev. Lett. 134, 163401 (2025)</a>
           </div>
-        </div>
-      </div>
-  </section>
-
-
-
-
-  <section class="p-5" id="research">
-    <div class="container">
-      <h1 class="txt_color_h">Research Interests</h1>
-      <div class="txt_color d-sm-flex center">
-        <div class="interests-container">
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">Quantum Gas</div>
-              <div class="interest-description">Ultracold dilute gases exhibiting quantum phenomena and many-body
-                interactions.</div>
-            </div>
-          </div>
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">Bose-Einstein Condensate</div>
-              <div class="interest-description">A state of matter with macroscopic quantum coherence at near absolute
-                zero.</div>
-            </div>
-          </div>
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">Many-Body Physics</div>
-              <div class="interest-description">Systems with interacting particles revealing emergent quantum
-                phenomena.</div>
-            </div>
-          </div>
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">Tensor Network</div>
-              <div class="interest-description">Efficient tools for high-dimensional quantum many-body wavefunctions.
-              </div>
-            </div>
-          </div>
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">DMRG</div>
-              <div class="interest-description">A variational method for accurate studies of 1D quantum systems.
-              </div>
-            </div>
-          </div>
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">Quantum Vortex</div>
-              <div class="interest-description">Topological defects in superfluids with quantized circulation.</div>
-            </div>
-          </div>
-          <div class="interest-card">
-            <div>
-              <div class="interest-title">Quantum Turbulence</div>
-              <div class="interest-description">Chaotic flow in quantum fluids revealing turbulence scales.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <h1 class="txt_color_h mt-4">Recent Research Works</h1>
-      <div class="row mt-4 research-item">
-        <div class="col-12">
-          <h2>Distinguishing superfluid and supersolid phase using vortex motion <a
-              style="font-size: 18px; color: #2d98a6; text-decoration: none;"
-              href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.163401"> (Phys. Rev. Lett. 134, 163401 (2025))</a>
-          </h2>
           <p>
-      We propose an experimental method to distinguish supersolid and superfluid phases using vortex dipole. Vortex dipole behaves separately in these two phases. By tracing the trajectory of the vortices and calculating the correlation between trajectories, one can identify the phase.
-      <span class="some-more-button" onclick="toggleCollapsible(this)">Show Less</span>
-    </p>
-          <div class="collapsible-section">
-            <div class="collapsible-content mt-3" style="display: block;">
-              <div class="row">
-                <div class="col-lg-6 col-12 d-flex align-items-center mb-4 mb-lg-0">
-                  <img class="img-fluid rounded mx-auto d-block recent-research-img"
-                    src="img/works/Schema_SS_LG_Final_merge.png" alt="" />
-                </div>
-                <div class="col-lg-6 col-12 d-flex align-items-center">
-                  <img class="img-fluid rounded mx-auto d-block recent-research-img"
-                    src="img/works/SF_SS_Vortex_Path.png" alt="" />
-                </div>
-              </div>
+            A supersolid flows without friction like a superfluid while also forming a crystal, which makes it hard
+            to identify in experiments. We proposed watching how a vortex dipole moves. In a superfluid the vortex pair
+            travels smoothly, while in a supersolid the vortices are pinned by the underlying density crystal and
+            follow a staircase path. A correlation function built from the vortex trajectories shows a secondary peak
+            only in the supersolid, which gives an optically measurable order parameter for cold-atom experiments.
+          </p>
+          <button type="button" class="some-more-button" aria-expanded="true" onclick="toggleCollapsible(this)">Hide
+            figures</button>
+          <div class="collapsible-content">
+            <div class="figure-grid">
+              <figure>
+                <img class="recent-research-img" src="img/works/Schema_SS_LG_Final_merge_web.png" loading="lazy"
+                  alt="Schematic phase diagram of superfluid, supersolid and solid phases, and a dipolar supersolid stirred by Laguerre-Gaussian beams" />
+              </figure>
+              <figure>
+                <img class="recent-research-img" src="img/works/SF_SS_Vortex_Path.png" loading="lazy"
+                  alt="Vortex trajectories in a supersolid (staircase path) and a superfluid (straight path)" />
+              </figure>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="row mt-4 research-item">
-        <div class="col-12">
-          <h2>Studies on Dipolar Bose-Einstein Condensate</h2>
+        <div class="research-item">
+          <h3>Dipolar Bose&ndash;Einstein condensates and supersolids</h3>
+          <div class="research-meta">IIT Kharagpur &amp; Virginia Tech &middot;
+            <a href="https://doi.org/10.1103/PhysRevResearch.4.043124" target="_blank" rel="noopener">PRR 4, 043124
+              (2022)</a>,
+            <a href="https://doi.org/10.1103/PhysRevA.107.063303" target="_blank" rel="noopener">PRA 107, 063303
+              (2023)</a>,
+            <a href="https://doi.org/10.1103/PhysRevA.109.063321" target="_blank" rel="noopener">PRA 109, 063321
+              (2024)</a>,
+            <a href="https://doi.org/10.1103/PhysRevA.110.033322" target="_blank" rel="noopener">PRA 110, 033322
+              (2024)</a>
+          </div>
           <p>
-      We have done several works on dipolar BEC under different trapping geometries: 2D-3D harmonic potential and 3D bubble trap potential with rotation. We also consider dipolar-dipolar and dipolar-nondipolar multicomponent mixture of <sup>164</sup>Dy and <sup>168</sup>Er.
-      <span class="some-more-button" onclick="toggleCollapsible(this)">Show More</span>
-    </p>
-          <div class="collapsible-section">
-            <div class="collapsible-content mt-3" style="display: none;">
-              <div class="row">
-                <div class="col-lg-6 col-12 d-flex align-items-center mb-4 mb-lg-0">
-                  <img class="img-fluid rounded mx-auto d-block recent-research-img" src="img/works/two-comp-1.png"
-                    alt="" />
-                </div>
-                <div class="col-lg-6 col-12 d-flex align-items-center">
-                  <img class="img-fluid rounded mx-auto d-block recent-research-img" src="img/works/ene.png" alt="" />
-                </div>
-              </div>
+            Long-range dipole&ndash;dipole interactions in condensates of magnetic atoms such as dysprosium and erbium
+            stabilize quantum droplets, droplet crystals and supersolids. In collaborative work we
+            studied miscible&ndash;immiscible supersolid and droplet-crystal states in dipolar mixtures, induced
+            supersolidity in a Dy&ndash;Er mixture, control of Dy condensate phases through dipolar anisotropy, and
+            supersolidity and hypersonic flow in a rotating bubble trap. My contribution was 3D simulations of the
+            extended Gross&ndash;Pitaevskii equation with Lee&ndash;Huang&ndash;Yang corrections.
+          </p>
+          <button type="button" class="some-more-button" aria-expanded="false" onclick="toggleCollapsible(this)">Show
+            figures</button>
+          <div class="collapsible-content" hidden>
+            <div class="figure-grid">
+              <figure>
+                <img class="recent-research-img" src="img/works/two-comp-1.png" loading="lazy"
+                  alt="Density isosurfaces of two-component dipolar condensates showing droplet and supersolid structures" />
+              </figure>
+              <figure>
+                <img class="recent-research-img" src="img/works/ene.png" loading="lazy"
+                  alt="Interspecies scattering-length ramp and the resulting superfluid fractions of Dy and Er during induced supersolidity" />
+              </figure>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="row mt-4 research-item">
-        <div class="col-12">
-          <h2>2D Quantum Turbulence in Bose-Einstein Condensate</h2>
+        <div class="research-item">
+          <h3>Light-induced vortices and 2D quantum turbulence</h3>
+          <div class="research-meta">PhD, IIT Kharagpur &middot;
+            <a href="https://doi.org/10.1088/1361-6455/ab42c4" target="_blank" rel="noopener">J. Phys. B 53, 025302
+              (2020)</a>,
+            <a href="https://doi.org/10.1016/j.physleta.2021.127776" target="_blank" rel="noopener">Phys. Lett. A 421,
+              127776 (2022)</a>,
+            <a href="https://doi.org/10.1103/PhysRevA.106.023306" target="_blank" rel="noopener">PRA 106, 023306
+              (2022)</a>
+          </div>
           <p>
-      We explore the dynamics of point vortices within a two-component Bose-Einstein Condensate (BEC), examining how interspecies interactions influence quantum turbulence. Our analysis reveals that the scaling laws of turbulence vary depending on the rotation frequency of the obstacle used to generate the vortices.
-      <span class="some-more-button" onclick="toggleCollapsible(this)">Show More</span>
-    </p>
-          <div class="collapsible-section">
-            <div class="collapsible-content mt-3" style="display: none;">
-              <div class="row">
-                <div class="col-lg-6 col-12 d-flex align-items-center mb-4 mb-lg-0">
-                  <img class="img-fluid rounded mx-auto d-block recent-research-img" src="img/works/vor1.png" alt="" />
-                </div>
-                <div class="col-lg-6 col-12 d-flex align-items-center">
-                  <img class="img-fluid rounded mx-auto d-block recent-research-img" src="img/works/vor22.png" alt="" />
-                </div>
-              </div>
+            My PhD studied how light and moving obstacles create vortices and turbulence in two-dimensional
+            Bose&ndash;Einstein condensates. An azimuthally asymmetric Laguerre&ndash;Gaussian beam transfers more
+            orbital angular momentum than its topological charge alone, nucleating a superposition of vortex states.
+            In two-component condensates stirred by rotating paddle potentials, vortex nucleation peaks when the
+            obstacle moves near the speed of sound, the sense of rotation determines which vortex species dominates,
+            and the energy spectrum follows Kolmogorov's &minus;5/3 scaling law.
+          </p>
+          <button type="button" class="some-more-button" aria-expanded="false" onclick="toggleCollapsible(this)">Show
+            figures</button>
+          <div class="collapsible-content" hidden>
+            <div class="figure-grid">
+              <figure>
+                <img class="recent-research-img" src="img/works/vor1.png" loading="lazy"
+                  alt="Vortex nucleation in both components of a binary condensate stirred by rotating paddles, at t = 0, 1 and 2 s" />
+              </figure>
+              <figure>
+                <img class="recent-research-img" src="img/works/vor22.png" loading="lazy"
+                  alt="Incompressible kinetic-energy spectra showing k^-5/3 and k^-3 scaling for two paddle rotation frequencies" />
+              </figure>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="text-center ">
-        Visit my <a href="publications.html">Publications</a> page for more details.
-      </div>
-
-  </section>
+        <p class="section-footnote">
+          See <a href="#publications">Publications</a> for the full list.
+        </p>
+      </section>
 
 
+      <!-- ===================== Publications ===================== -->
+      <section class="content-section" id="publications" hidden>
+        <p class="pub-intro">
+          Peer-reviewed journal articles and conference proceedings (<span id="pub-count">14</span>). Citations are
+          tracked on <a href="https://scholar.google.com/citations?user=PvcLNcIAAAAJ&hl=en" target="_blank"
+            rel="noopener">Google Scholar</a>.
+        </p>
+        <table class="pub-table">
+          <thead>
+            <tr>
+              <th scope="col">Year</th>
+              <th scope="col">Article</th>
+            </tr>
+          </thead>
+          <tbody id="myTable">
+          </tbody>
+        </table>
+      </section>
 
 
+      <footer class="footer">
+        <p>&copy; 2026 Subrata Das &middot; Last updated December 2026</p>
+      </footer>
+    </main>
+  </div>
 
-
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-    crossorigin="anonymous"></script>
-  <script src="js/background.js"></script>
   <script src="js/common.js"></script>
-
-
-
-
-
-  <footer class="footer">
-    <hr>
-    <div class="container">
-      <p class="text-muted">© 2025 Subrata Das</p>
-      <script>
-        document.getElementById("last-update-text").textContent = `Last updated: ${last_update}`;
-      </script>
-      <p class="text-muted" style="font-size: 12px;">Last updated: April, 2025</p>
-    </div>
-  </footer>
-
+  <script src="js/pubs.js"></script>
 </body>
 
 </html>
